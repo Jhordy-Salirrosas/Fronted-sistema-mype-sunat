@@ -235,7 +235,7 @@ export default function InventoryOpeningPage() {
         } else {
           setError('No se encontraron líneas válidas (Formato esperado: SKU, Cantidad, CostoUnitario).');
         }
-      } catch (err) {
+      } catch {
         setError('Error al procesar el archivo CSV.');
       }
     };

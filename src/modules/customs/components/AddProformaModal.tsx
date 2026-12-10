@@ -131,9 +131,11 @@ export const AddProformaModal: React.FC<AddProformaModalProps> = ({
     e.preventDefault();
     setError(null);
 
-    let supplierId = selectedSupplierId;
-    let supplierName = '';
-    let supplierCountry = 'CN';
+    // Ambos caminos (crear proveedor o elegir uno existente) asignan las tres
+    // variables antes de usarlas, así que se declaran sin valor inicial.
+    let supplierId: string;
+    let supplierName: string;
+    let supplierCountry: string;
 
     if (isCreatingSupplier) {
       if (!newSupplierName.trim()) {
@@ -151,7 +153,7 @@ export const AddProformaModal: React.FC<AddProformaModalProps> = ({
         supplierId = createdSupplier.id;
         supplierName = createdSupplier.business_name;
         supplierCountry = createdSupplier.country_code;
-      } catch (err: any) {
+      } catch {
         setError('No se pudo registrar el nuevo proveedor extranjero.');
         return;
       }

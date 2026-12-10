@@ -199,13 +199,16 @@ export function InvoiceEmissionForm({ soloNotas = false }: { soloNotas?: boolean
   // `invoiceEmitDraft`, así que aquí solo se guarda el estado.
   const { data: commercialDefaults, isError: defaultsError } = useCommercialDefaults();
   const [formaPago, setFormaPago] = useState<'Contado' | 'Credito'>('Contado');
+  // medioPago y cuotas se declaran antes del efecto que los usa: acceder a sus
+  // setters en un efecto declarado por encima de los estados era un error de
+  // orden que la regla de inmutabilidad de React detecta.
+  const [medioPago, setMedioPago] = useState<import('../types/invoiceEmision.types').MedioPagoVenta>('EFECTIVO');
+  const [cuotas, setCuotas] = useState<readonly CuotaBorrador[]>([]);
   useEffect(() => {
     if (esTipoNota(tipo)) { restaurando.current = false; return; }
     if (restaurando.current) { restaurando.current=false; return; }
     if (commercialDefaults) { setFormaPago(permittedDefault(commercialDefaults, clienteSeleccionado?.tieneCredito === true, tipo)); setMedioPago(commercialDefaults.medio_pago); setCuotas([]); }
   }, [commercialDefaults, clienteSeleccionado?.id, clienteSeleccionado?.tieneCredito, tipo]);
-  const [medioPago, setMedioPago] = useState<import('../types/invoiceEmision.types').MedioPagoVenta>('EFECTIVO');
-  const [cuotas, setCuotas] = useState<readonly CuotaBorrador[]>([]);
   const intento = useRef(crearIntentoEmision());
   const [enviando, setEnviando] = useState(false);
   const [catalogoEstado, setCatalogoEstado] = useState<'listo' | 'cargando' | 'error'>('cargando');

@@ -15,7 +15,11 @@ export function RetencionMaestro({ documento, razonSocial, valor, onChange, disa
   const onChangeRef = useRef(onChange);
   const documentoAnterior = useRef(documento);
   const cambioManual = useRef(false);
-  onChangeRef.current = onChange;
+  // El ref se sincroniza en un efecto y no durante el render: escribir un ref
+  // en render es justo lo que la regla de React prohíbe.
+  useEffect(() => {
+    onChangeRef.current = onChange;
+  }, [onChange]);
   const tipo = documento.length === 11 ? '6' : documento.length === 8 ? '1' : '';
 
   const taxStatus = useQuery({

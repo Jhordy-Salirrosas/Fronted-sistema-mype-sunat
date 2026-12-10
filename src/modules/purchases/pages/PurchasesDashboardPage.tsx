@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { Link } from 'react-router-dom';
 import { AlertCircle, CheckCircle2, Clock, Receipt, WalletCards } from 'lucide-react';
@@ -7,10 +8,13 @@ const money = (n: number) => `S/ ${n.toLocaleString('es-PE', { minimumFractionDi
 export default function PurchasesDashboardPage() {
   const { data, isLoading } = useQuery({ queryKey: ['purchases-dashboard'], queryFn: () => purchasesApi.listPurchases() });
   const compras = data?.items ?? [];
+  // «Ahora» se captura una vez al montar: Date.now() durante el render es una
+  // llamada impura y la regla de pureza de React la rechaza.
+  const [ahora] = useState(() => Date.now());
   const total = compras.reduce((s, c) => s + c.totalAmount, 0);
   const pagado = compras.reduce((s, c) => s + c.paidAmount, 0);
   const saldo = compras.reduce((s, c) => s + c.pendingAmount, 0);
-  const vencidas = compras.filter((c) => c.pendingAmount > 0 && Date.now() - new Date(c.issueDate).getTime() > 30 * 86400000);
+  const vencidas = compras.filter((c) => c.pendingAmount > 0 && ahora - new Date(c.issueDate).getTime() > 30 * 86400000);
   return <Page>
     <PageHeader title="Resumen de compras" description="Compras nacionales, pagos y cuentas por pagar" />
     <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4 mb-5">

@@ -23,6 +23,11 @@ export default defineConfig([
         'warn',
         { allowConstantExport: true },
       ],
+      // Deuda congelada (2026-12): `any` y setState dentro de efectos quedan
+      // como aviso para que el lint pueda correr en CI sin bloquear. Cuando el
+      // conteo llegue a cero, vuelven a "error" y el gate queda estricto.
+      '@typescript-eslint/no-explicit-any': 'warn',
+      'react-hooks/set-state-in-effect': 'warn',
     },
   },
   {

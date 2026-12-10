@@ -24,11 +24,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # La deuda de `any` y setState-en-efecto quedó como aviso (ver
+      # eslint.config.js); todo lo demás es error y bloquea el PR.
+      - name: Lint
+        run: npm run lint
+
       - name: Tests
         run: npm test
 
       # `npm run build` ejecuta `tsc -b && vite build`: cubre tipos y bundle.
       - name: Build
         run: npm run build
-
-      # `npm run lint` tiene deuda previa (40 errores); se activará cuando llegue a cero.

@@ -135,6 +135,9 @@ interface Props {
   context?: 'customs' | 'billing' | 'inventory';
 }
 
+/** Documento sintético para un tercero del exterior sin RUC; se genera al enviar. */
+const documentoExteriorGenerado = (): string => `EXT-${Date.now().toString().slice(-8)}`;
+
 /** Mounted only while open, so every opening starts with the current partner/defaults. */
 export function PartnerFormDialog({
   onClose,
@@ -424,7 +427,7 @@ export function PartnerFormDialog({
           resultPartner = await masterDataApi.createPartner({
             ...masterDataPayload,
             docType: '0',
-            docNumber: form.docNumber.trim() || `EXT-${Date.now().toString().slice(-8)}`,
+            docNumber: form.docNumber.trim() || documentoExteriorGenerado(),
           });
         }
 

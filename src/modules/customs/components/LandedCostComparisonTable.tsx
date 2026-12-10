@@ -37,7 +37,7 @@ export const LandedCostComparisonTable: React.FC<LandedCostComparisonTableProps>
   // 1. Si existe desglose ya calculado por el servicio backend, usarlo
   let breakdown = sheet?.series_breakdown || [];
   let totalCifPen = Number(sheet?.total_cif_pen) || 0;
-  let totalExpensesPen = Number(sheet?.total_local_expenses_pen) || Number(totalLocalExpensesPen) || 0;
+  const totalExpensesPen = Number(sheet?.total_local_expenses_pen) || Number(totalLocalExpensesPen) || 0;
   let totalCostPen = Number(sheet?.total_inventory_cost_pen) || (totalCifPen + totalExpensesPen);
 
   // 2. Si aún no se ha ejecutado el recálculo backend, proyectar en vivo desde la DAM oficial

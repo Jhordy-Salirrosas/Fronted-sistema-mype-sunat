@@ -180,7 +180,7 @@ export default function ImportQuotationsPage() {
             <QuotationComparisonMatrix
               quotation={selectedQuotationQuery.data}
               onOpenAddProforma={() => setIsAddProformaOpen(true)}
-              onOrderCreated={(_orderId) => {
+              onOrderCreated={() => {
                 navigate('/customs/orders');
               }}
             />

@@ -1,0 +1,22 @@
+{
+  "caseId": "RNF-USAB-01",
+  "title": "RNF-USAB-01 · Revisar comprobantes rechazados desde el resumen",
+  "status": "failed",
+  "expectedStatus": "passed",
+  "taskStartedAt": "2026-12-13T21:35:51.800Z",
+  "elapsedMs": 12216,
+  "actionCount": 1,
+  "observations": [
+    "El resumen anuncia 1 comprobante(s) rechazado(s).",
+    "Tras esperar el estado estable, el contador provisional muestra 0; la bandeja sigue cargando, así que se omite la captura final."
+  ],
+  "apiErrors": [
+    "400 /api/v1/invoices/alertas"
+  ],
+  "screenshots": [
+    "capturas/RNF-USAB-01-01-resumen.png"
+  ],
+  "errors": [
+    "Error: La bandeja sigue cargando y no permite evaluar un resultado final.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m"
+  ]
+}

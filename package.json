@@ -10,6 +10,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
+    "test:rnf:usabilidad": "playwright test -c test/RNF/Usabilidad/playwright.config.ts",
     "preview": "vite preview"
   },
   "dependencies": {

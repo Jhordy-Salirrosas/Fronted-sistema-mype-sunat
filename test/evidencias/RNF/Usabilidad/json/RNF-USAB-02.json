@@ -1,0 +1,25 @@
+{
+  "caseId": "RNF-USAB-02",
+  "title": "RNF-USAB-02 · Configurar una boleta y su medio de pago",
+  "status": "failed",
+  "expectedStatus": "passed",
+  "taskStartedAt": "2026-12-13T21:36:09.726Z",
+  "elapsedMs": 2989,
+  "actionCount": 3,
+  "observations": [
+    "La pantalla carga el formulario, pero muestra un error al obtener la serie.",
+    "La selección de tipo y medio de pago funciona; el error de serie impide continuar con una emisión."
+  ],
+  "apiErrors": [
+    "400 /api/v1/invoices/alertas",
+    "400 /api/v1/invoices/config",
+    "400 /api/v1/invoices/config"
+  ],
+  "screenshots": [
+    "capturas/RNF-USAB-02-02-formulario-serie-error.png",
+    "capturas/RNF-USAB-02-03-boleta-yape.png"
+  ],
+  "errors": [
+    "Error: La pantalla debe cargar una serie válida antes de que el usuario continúe con la emisión.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m"
+  ]
+}

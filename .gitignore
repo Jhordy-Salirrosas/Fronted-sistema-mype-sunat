@@ -66,3 +66,13 @@ test/evidencias/e2e/videos/
 ehthumbs.db
 Thumbs.db
 Desktop.ini
+
+# Evidencias RNF de usabilidad: conservar capturas, videos y logs de Playwright
+!test/evidencias/RNF/Usabilidad/capturas/
+!test/evidencias/RNF/Usabilidad/capturas/**
+!test/evidencias/RNF/Usabilidad/videos/
+!test/evidencias/RNF/Usabilidad/videos/**
+!test/evidencias/RNF/Usabilidad/**/*.webm
+!test/evidencias/RNF/Usabilidad/logs/
+!test/evidencias/RNF/Usabilidad/logs/**
+test/evidencias/RNF/Usabilidad/ejecuciones/

@@ -65,7 +65,8 @@ const captureCheckpoint = async (
   });
 };
 
-test.afterEach(async (_fixtures, testInfo) => {
+test.afterEach(async ({ page }, testInfo) => {
+  void page;
   const run = runs.get(testInfo.testId);
   if (!run) return;
 

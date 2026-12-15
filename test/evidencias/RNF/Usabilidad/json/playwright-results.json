@@ -5,7 +5,10 @@
       "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\node_modules\\@playwright\\test\\cli.js",
       "test",
       "-c",
-      "test/RNF/Usabilidad/playwright.config.ts"
+      "test/RNF/Usabilidad/playwright.config.ts",
+      "--list",
+      "--grep",
+      "RNF-USAB-02"
     ],
     "configFile": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\playwright.config.ts",
     "rootDir": "C:/Users/Carlos Ahumada Soles/OneDrive/Documentos/taller-integrador/Fronted-sistema-mype-sunat/test/RNF/Usabilidad",
@@ -18,18 +21,14 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {
-      "actualWorkers": 1
-    },
+    "metadata": {},
     "preserveOutput": "always",
     "projects": [
       {
         "outputDir": "C:/Users/Carlos Ahumada Soles/OneDrive/Documentos/taller-integrador/Fronted-sistema-mype-sunat/test/evidencias/RNF/Usabilidad/ejecuciones",
         "repeatEach": 1,
         "retries": 0,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "id": "",
         "name": "",
         "testDir": "C:/Users/Carlos Ahumada Soles/OneDrive/Documentos/taller-integrador/Fronted-sistema-mype-sunat/test/RNF/Usabilidad",
@@ -47,9 +46,7 @@
         "outputDir": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\evidencias\\RNF\\Usabilidad\\ejecuciones",
         "repeatEach": 1,
         "retries": 0,
-        "metadata": {
-          "actualWorkers": 1
-        },
+        "metadata": {},
         "name": "",
         "testDir": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad",
         "snapshotDir": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad",
@@ -109,77 +106,8 @@
       "line": 0,
       "specs": [
         {
-          "title": "RNF-USAB-01 · Revisar comprobantes rechazados desde el resumen",
-          "ok": false,
-          "tags": [],
-          "tests": [
-            {
-              "timeout": 90000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 17004,
-                  "error": {
-                    "message": "Error: La bandeja sigue cargando y no permite evaluar un resultado final.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
-                    "stack": "Error: La bandeja sigue cargando y no permite evaluar un resultado final.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts:153:98",
-                    "location": {
-                      "file": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts",
-                      "column": 98,
-                      "line": 153
-                    },
-                    "snippet": " \u001b[90m 151 |\u001b[39m       \u001b[32m`Tras esperar el estado estable, el contador provisional muestra ${count}; la bandeja sigue cargando, así que se omite la captura final.`\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 152 |\u001b[39m     )\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 153 |\u001b[39m     expect(isStillLoading\u001b[33m,\u001b[39m \u001b[32m'La bandeja sigue cargando y no permite evaluar un resultado final.'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 154 |\u001b[39m     \u001b[36mreturn\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m   }\n \u001b[90m 156 |\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts",
-                        "column": 98,
-                        "line": 153
-                      },
-                      "message": "Error: La bandeja sigue cargando y no permite evaluar un resultado final.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n  151 |       `Tras esperar el estado estable, el contador provisional muestra ${count}; la bandeja sigue cargando, así que se omite la captura final.`,\n  152 |     );\n> 153 |     expect(isStillLoading, 'La bandeja sigue cargando y no permite evaluar un resultado final.').toBe(false);\n      |                                                                                                  ^\n  154 |     return;\n  155 |   }\n  156 |\n    at C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts:153:98"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-13T21:35:46.882Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "RNF-USAB-01-01-resumen",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\evidencias\\RNF\\Usabilidad\\ejecuciones\\usabilidad-RNF-USAB-01-·-R-1628a-rechazados-desde-el-resumen\\attachments\\RNF-USAB-01-01-resumen-ae47856112bc1aead06149d9ffc9a437518d25f7.png"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\evidencias\\RNF\\Usabilidad\\ejecuciones\\usabilidad-RNF-USAB-01-·-R-1628a-rechazados-desde-el-resumen\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts",
-                    "column": 98,
-                    "line": 153
-                  }
-                }
-              ],
-              "status": "unexpected"
-            }
-          ],
-          "id": "1a2aa5e06bc957fc3847-20a7c49b2bbaa32cd92b",
-          "file": "usabilidad.spec.ts",
-          "line": 97,
-          "column": 1
-        },
-        {
           "title": "RNF-USAB-02 · Configurar una boleta y su medio de pago",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -188,67 +116,13 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [
-                {
-                  "workerIndex": 1,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 6882,
-                  "error": {
-                    "message": "Error: La pantalla debe cargar una serie válida antes de que el usuario continúe con la emisión.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
-                    "stack": "Error: La pantalla debe cargar una serie válida antes de que el usuario continúe con la emisión.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts:219:5",
-                    "location": {
-                      "file": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts",
-                      "column": 5,
-                      "line": 219
-                    },
-                    "snippet": " \u001b[90m 217 |\u001b[39m     \u001b[36mawait\u001b[39m seriesError\u001b[33m.\u001b[39misVisible()\u001b[33m,\u001b[39m\n \u001b[90m 218 |\u001b[39m     \u001b[32m'La pantalla debe cargar una serie válida antes de que el usuario continúe con la emisión.'\u001b[39m\u001b[33m,\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 219 |\u001b[39m   )\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 220 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 221 |\u001b[39m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts",
-                        "column": 5,
-                        "line": 219
-                      },
-                      "message": "Error: La pantalla debe cargar una serie válida antes de que el usuario continúe con la emisión.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n  217 |     await seriesError.isVisible(),\n  218 |     'La pantalla debe cargar una serie válida antes de que el usuario continúe con la emisión.',\n> 219 |   ).toBe(false);\n      |     ^\n  220 | });\n  221 |\n    at C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts:219:5"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-13T21:36:05.671Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "RNF-USAB-02-02-formulario-serie-error",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\evidencias\\RNF\\Usabilidad\\ejecuciones\\usabilidad-RNF-USAB-02-·-C-16248-a-boleta-y-su-medio-de-pago\\attachments\\RNF-USAB-02-02-formulario-serie-error-a850105fb946a37480cd13000b30f565d0a253d6.png"
-                    },
-                    {
-                      "name": "RNF-USAB-02-03-boleta-yape",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\evidencias\\RNF\\Usabilidad\\ejecuciones\\usabilidad-RNF-USAB-02-·-C-16248-a-boleta-y-su-medio-de-pago\\attachments\\RNF-USAB-02-03-boleta-yape-ce7258b18e9a3d449a49091307962dfd03dc6634.png"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\evidencias\\RNF\\Usabilidad\\ejecuciones\\usabilidad-RNF-USAB-02-·-C-16248-a-boleta-y-su-medio-de-pago\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Carlos Ahumada Soles\\OneDrive\\Documentos\\taller-integrador\\Fronted-sistema-mype-sunat\\test\\RNF\\Usabilidad\\usabilidad.spec.ts",
-                    "column": 5,
-                    "line": 219
-                  }
-                }
-              ],
-              "status": "unexpected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "1a2aa5e06bc957fc3847-dc47defb9e0451ae5393",
           "file": "usabilidad.spec.ts",
-          "line": 177,
+          "line": 178,
           "column": 1
         }
       ]
@@ -256,11 +130,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-13T21:35:45.246Z",
-    "duration": 27884.059,
+    "startTime": "2026-12-15T01:19:13.807Z",
+    "duration": 525.1519999999998,
     "expected": 0,
-    "skipped": 0,
-    "unexpected": 2,
+    "skipped": 1,
+    "unexpected": 0,
     "flaky": 0
   }
 }

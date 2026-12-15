@@ -66,8 +66,8 @@ export const inventoryPurchasesApi = {
     return data;
   },
 
-  supplierStatement: async (doc: string): Promise<{ supplierDoc: string; purchases: Array<{ id: string; number: string; document: string; date: string; total: number; paid: number; balance: number; status: string }>; payments: Array<{ id: string; date: string; amount: number; method: string; reference: string; concept: string }>; totals: { total: number; paid: number; balance: number } }> => {
-    const { data } = await apiClient.get(`/purchases/suppliers/${encodeURIComponent(doc)}/statement`);
+  supplierStatement: async (doc: string, options?: { limit?: number; offset?: number }): Promise<{ supplierDoc: string; purchases: Array<{ id: string; number: string; document: string; date: string; total: number; paid: number; balance: number; status: string }>; payments: Array<{ id: string; date: string; amount: number; method: string; reference: string; concept: string }>; totals: { total: number; paid: number; credited: number; balance: number }; pagination: { limit: number; offset: number; total: number; hasMore: boolean } }> => {
+    const { data } = await apiClient.get(`/purchases/suppliers/${encodeURIComponent(doc)}/statement`, { params: options });
     return data;
   },
 
@@ -99,4 +99,3 @@ export const inventoryPurchasesApi = {
     return response.data;
   },
 };
-

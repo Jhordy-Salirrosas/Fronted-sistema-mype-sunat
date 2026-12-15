@@ -9,6 +9,7 @@ import { documentoTerceroValido } from '@/modules/customs/libPartnerValidation';
 import { formatDateTimeToPeru } from '@/lib/formatters';
 
 const money = (n: number) => `S/ ${n.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const STATEMENT_PAGE_SIZE = 100;
 
 export default function PurchasesPayablesPage() {
   const { data = [], isLoading, error } = useQuery({ queryKey: ['purchase-payables'], queryFn: () => inventoryPurchasesApi.listPayables() });
@@ -32,7 +33,22 @@ export default function PurchasesPayablesPage() {
   });
   const [statement, setStatement] = useState<Awaited<ReturnType<typeof inventoryPurchasesApi.supplierStatement>> | null>(null);
   const [loadingStatement, setLoadingStatement] = useState(false);
-  const verEstado = async (doc: string) => { setLoadingStatement(true); try { setStatement(await inventoryPurchasesApi.supplierStatement(doc)); } finally { setLoadingStatement(false); } };
+  const [loadingMore, setLoadingMore] = useState(false);
+  const verEstado = async (doc: string) => { setLoadingStatement(true); try { setStatement(await inventoryPurchasesApi.supplierStatement(doc, { limit: STATEMENT_PAGE_SIZE, offset: 0 })); } finally { setLoadingStatement(false); } };
+  const cargarMas = async () => {
+    if (!statement || loadingMore || !statement.pagination.hasMore) return;
+    setLoadingMore(true);
+    try {
+      const siguiente = await inventoryPurchasesApi.supplierStatement(statement.supplierDoc, { limit: statement.pagination.limit, offset: statement.pagination.offset + statement.pagination.limit });
+      setStatement({
+        ...siguiente,
+        purchases: [...statement.purchases, ...siguiente.purchases],
+        payments: [...statement.payments, ...siguiente.payments],
+      });
+    } finally {
+      setLoadingMore(false);
+    }
+  };
   const total = data.reduce((a, c) => a + c.balance, 0);
   const vencido = data.reduce((a, c) => a + c.overdue, 0);
   return (
@@ -61,7 +77,12 @@ export default function PurchasesPayablesPage() {
         <DialogContent className="max-w-3xl">
           <DialogHeader><DialogTitle>Estado de cuenta {statement?.supplierDoc}</DialogTitle><DialogDescription>Total {money(statement?.totals.total ?? 0)} · Pagado {money(statement?.totals.paid ?? 0)} · Saldo {money(statement?.totals.balance ?? 0)}</DialogDescription></DialogHeader>
           <Table><TableHeader><TableRow><TableHead>Compra</TableHead><TableHead>Fecha</TableHead><TableHead align="right">Total</TableHead><TableHead align="right">Pagado</TableHead><TableHead align="right">Saldo</TableHead></TableRow></TableHeader><TableBody>{(statement?.purchases ?? []).map((p) => <TableRow key={p.id}><TableCell>{p.number}</TableCell><TableCell>{new Date(p.date).toLocaleDateString('es-PE')}</TableCell><TableCell align="right">{money(p.total)}</TableCell><TableCell align="right">{money(p.paid)}</TableCell><TableCell align="right">{money(p.balance)}</TableCell></TableRow>)}</TableBody></Table>
-          <p className="text-xs text-muted-foreground">Pagos registrados: {(statement?.payments ?? []).length}</p>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="text-xs text-muted-foreground">
+              Mostrando {statement?.purchases.length ?? 0} de {statement?.pagination.total ?? 0} compras · Pagos de las compras mostradas: {statement?.payments.length ?? 0}
+            </p>
+            {statement?.pagination.hasMore ? <Button size="sm" variant="outline" disabled={loadingMore} onClick={() => void cargarMas()}>{loadingMore ? 'Cargando…' : 'Cargar más'}</Button> : null}
+          </div>
         </DialogContent>
       </Dialog>
       <Dialog open={abrirAlta} onOpenChange={setAbrirAlta}>

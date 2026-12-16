@@ -1,0 +1,1325 @@
+﻿NODE=v24.15.0
+
+> fronted-mype-sunat@0.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat
+
+ âœ“ test/unit/modules/invoices/m1DescuentoEntrada.test.tsx (4 tests) 1262ms
+   âœ“ borrador textual de descuento, global=false (2)
+     âœ“ escribe 4.13 secuencialmente y mantiene los dÃ­gitos antes del punto 471ms
+     âœ“ pega, borra, reescribe y formatea al abandonar sin alterar el monto 303ms
+ âœ“ test/unit/modules/invoices/customerMaster.test.tsx (9 tests) 1480ms
+   âœ“ busca en el maestro por rol CLIENTE, excluye inactivos y conserva ID, documento, nombre y direcciÃ³n 435ms
+   âœ“ permite escribir un cliente no registrado y retenciÃ³n manual incluso si falla la bÃºsqueda 362ms
+ âœ“ test/unit/modules/invoices/invoiceTa63Selector.test.tsx (2 tests) 1266ms
+   âœ“ pagina: solo aparece con detracciÃ³n, bloquea vacÃ­o y envÃ­a el cÃ³digo elegido 1255ms
+ âœ“ test/unit/modules/sire/sirePeriodosConsulta.test.tsx (17 tests) 1676ms
+   âœ“ SirePeriodosPage (9)
+     âœ“ muestra el estado pendiente y solo publica la tabla cuando el trabajo se completa 446ms
+ âœ“ test/unit/modules/invoices/invoiceCazaForm.test.tsx (3 tests) 1443ms
+   âœ“ F6 permite retirar la Ãºltima lÃ­nea y volver al catÃ¡logo en pagina 604ms
+   âœ“ F7 limpia un intento fallido al corregir el formulario en pagina 812ms
+ âœ“ test/unit/modules/invoices/invoiceBagsRegistered.test.tsx (6 tests) 1312ms
+   âœ“ pagina entrega dos bolsas con el producto registrado y no inventa SKU 1306ms
+ âœ“ test/unit/modules/invoices/invoiceDepositMovements.test.tsx (9 tests) 1927ms
+   âœ“ movimientos de detracciÃ³n (9)
+     âœ“ muestra movimientos, acumulado y saldo; agrega un complemento con nueva constancia 511ms
+ âœ“ test/unit/modules/invoices/invoiceBatchRetry.test.tsx (8 tests) 1743ms
+   âœ“ el Monitor real muestra vista previa de la API, confirma y conserva los conteos reales tras actualizar 657ms
+   âœ“ cancelar no publica y un lote sin elegibles no permite confirmar 335ms
+   âœ“ error de vista previa deja aviso sin publicar; se puede volver a consultar 367ms
+ âœ“ test/unit/modules/invoices/pulidosRucEmisor.test.tsx (7 tests) 1568ms
+   âœ“ edita y persiste por el PUT real, refresca origen y mantiene el RUC de sesiÃ³n 527ms
+ âœ“ test/unit/modules/invoices/invoicePageReferenceIgv.test.tsx (1 test) 1624ms
+   âœ“ LiquidaciÃ³n de la ruta real separa IGV referencial del cobrado y del total 1622ms
+ âœ“ test/unit/modules/invoices/invoicePageKeyboard.test.tsx (3 tests) 1668ms
+   âœ“ Alt+C/P/L funciona desde body y por code, sin duplicarse dentro del formulario 435ms
+   âœ“ Ctrl+Enter fuera del form abre revisiÃ³n y confirmar ejecuta las validaciones y un solo POST 1038ms
+ âœ“ test/unit/modules/invoices/invoiceFormValidation.test.tsx (6 tests) 2027ms
+   âœ“ pagina bloquea las mismas entradas antes del POST 1377ms
+   âœ“ pagina convierte la cantidad decimal a entera antes de emitir 642ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoiceMonitorReal.test.tsx (11 tests) 2775ms
+   âœ“ API sin historial: documentos Ãºnicos DLQ, estados finales, pÃ¡ginas y trabajos separados 407ms
+   âœ“ recorre una DLQ de 101 documentos con la paginaciÃ³n real de 100 filas 673ms
+   âœ“ compacta la orientaciÃ³n de F001-00000005 y abre el visor existente al pulsar la fila 326ms
+ âœ“ test/unit/modules/invoices/invoiceMonitorRetry.test.tsx (14 tests) 2180ms
+   âœ“ retroalimentaciÃ³n del reintento de CDR en el Monitor (3)
+     âœ“ muestra el resultado encolado=true y lo conserva al refrescar 464ms
+ âœ“ test/unit/modules/accounting/accountingAuditPage.test.tsx (6 tests) 1734ms
+   âœ“ muestra los hallazgos de reglas, asientos y comprobantes 306ms
+   âœ“ permite revisar todo el histÃ³rico 430ms
+   âœ“ simula la regularizaciÃ³n sin escribir y luego la ejecuta 436ms
+stderr | test/unit/modules/invoices/invoiceCazaBandeja.test.tsx > Bandeja deriva F001-52 exonerada y agrega ICBPER por el recorrido real de lista y detalle
+In HTML, <p> cannot be a descendant of <p>.
+This will cause a hydration error.
+System.Management.Automation.RemoteException
+  ...
+    <section className="flex-1 out...">
+      <InvoiceTable comprobantes={[...]} sinAcciones={true} mensajeVacio={undefined} onVerXml={function onVerXml} ...>
+        <Card flush={true}>
+          <div data-slot="card" data-size="default" data-flush={true} className={"group/ca..."}>
+            <div>
+            <Table>
+              <div data-slot="table-cont..." className="relative w...">
+                <table data-slot="table" className="w-full cap...">
+                  <caption>
+                  <TableHeader>
+                  <TableBody>
+                    <tbody data-slot="table-body" className={"[&_tr:la..."}>
+                      <InvoiceTableRow>
+                      <InvoiceTableRow comprobante={{...}} sinAcciones={true} onVerXml={function onVerXml} ...>
+                        <TableRow className="cursor-poi..." tabIndex={0} data-invoice-id="73" aria-label="Ver detall..." ...>
+                          <tr data-slot="table-row" className="border-b t..." tabIndex={0} data-invoice-id="73" ...>
+                            <TableCell>
+                            <TableCell>
+                            <TableCell>
+                            <TableCell align="right">
+                              <td data-slot="table-cell" data-align="right" className={"p-2 alig..."}>
+                                <PageText variant="label">
+>                                 <p
+>                                   data-slot="page-text"
+>                                   data-variant="label"
+>                                   className="text-xs font-medium text-foreground"
+>                                 >
+                                    <PageText variant="caption">
+>                                     <p
+>                                       data-slot="page-text"
+>                                       data-variant="caption"
+>                                       className="text-xs text-muted-foreground"
+>                                     >
+                            ...
+                      ...
+System.Management.Automation.RemoteException
+<p> cannot contain a nested <p>.
+See this log for the ancestor stack trace.
+System.Management.Automation.RemoteException
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoice8eCustomerIdentity.test.tsx (4 tests) 3052ms
+   âœ“ pagina invalida documento al editar nombre y conserva el texto durante la bÃºsqueda 1270ms
+   âœ“ pagina invalida nombre al editar documento confirmado 843ms
+   âœ“ mantiene el descarte de sugerencias resueltas fuera de orden 765ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/auth/roleActionEditor.test.tsx (4 tests) 3815ms
+   âœ“ muestra el catÃ¡logo de acciones por rol y ADMIN bloqueado, incluso una denegaciÃ³n persistida 1552ms
+   âœ“ guarda cambios no ADMIN e invalida las acciones efectivas del usuario 1097ms
+   âœ“ expone el rechazo al guardar sin anunciar Ã©xito 761ms
+   âœ“ fallo de consulta deja el editor sin posibilidad de guardar 402ms
+ âœ“ test/unit/modules/invoices/invoiceCazaBandeja.test.tsx (11 tests) 3162ms
+   âœ“ F4 la lista filtra el conjunto sin la franja de pestaÃ±as 569ms
+   âœ“ F5 CDR disponible=false controla la descarga y extrae el motivo del servidor 400ms
+   âœ“ Parte 9 descarga el PDF oficial desde el detalle de la fila 343ms
+   âœ“ primera emisiÃ³n ofrece una salida y los filtros vacÃ­os se pueden limpiar 426ms
+   âœ“ la fila abre el detalle modal y conserva sus descargas 398ms
+   âœ“ la lectura real del detalle actualiza el estado persistente de su fila sin otra consulta de lista 325ms
+ âœ“ test/unit/modules/auth/rolesDynamic.test.tsx (14 tests) 4599ms
+   âœ“ editor usa roles y nombres nuevos de la API, pero no permite asignar/grabar propios con flag apagado 1900ms
+   âœ“ edita menÃºs por cÃ³digo y guarda Ãºnicamente la matriz de menÃºs, sin ADMIN 1407ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoiceNotasSeparadas.test.tsx (6 tests) 3803ms
+   âœ“ notas separadas en la bandeja real (6)
+     âœ“ separa filas por tipo_comprobante, con conteos y subtotales fiscales 761ms
+     âœ“ conserva la secciÃ³n de dÃ©bito vacÃ­a con conteo e importe cero 309ms
+     âœ“ busca cada tipo sin contaminar filas, conteos ni subtotales del otro 680ms
+     âœ“ aplica el rango de fechas a ambas secciones antes de contarlas 982ms
+     âœ“ filtra por estado sin mezclar crÃ©dito rechazado con dÃ©bito aceptado 846ms
+ âœ“ test/unit/modules/invoices/invoiceIdempotencyForm.test.tsx (5 tests) 4762ms
+   âœ“ pagina: 409 conserva todos los datos y reintentar conserva la clave; editar inicia otro intento 1538ms
+   âœ“ pagina: al perder la red transfiere exactamente la clave del intento a la Outbox 609ms
+   âœ“ pagina: despuÃ©s de un alta exitosa incluso el mismo cuerpo obtiene otra clave 1114ms
+   âœ“ la pÃ¡gina usa la serie activa de configuraciÃ³n aunque no sea F001 575ms
+   âœ“ pagina: envÃ­a el almacÃ©n elegido y lo conserva al reintentar 923ms
+ âœ“ test/unit/modules/purchases/nationalPurchaseModal.test.tsx (7 tests) 6739ms
+   âœ“ NationalPurchaseModal Â· RUC del proveedor (7)
+     âœ“ no admite letras: el campo queda vacÃ­o al teclear "asasasassa" 518ms
+     âœ“ limpia guiones y espacios al pegar un RUC con formato 561ms
+     âœ“ muestra el error del dÃ­gito verificador al salir del campo 655ms
+     âœ“ indica cuÃ¡ntos dÃ­gitos faltan cuando el RUC estÃ¡ incompleto 326ms
+     âœ“ bloquea el registro con RUC invÃ¡lido y no llama al API 2647ms
+     âœ“ registra la compra cuando el RUC supera el mÃ³dulo 11 1969ms
+ âœ“ test/unit/modules/invoices/invoiceClienteBusqueda.test.tsx (5 tests) 6090ms
+   âœ“ bÃºsqueda real del formulario de emisiÃ³n (5)
+     âœ“ limpia la razÃ³n social al editar el documento de un cliente seleccionado 1749ms
+     âœ“ busca FERRETERIA por razÃ³n social y llena el documento al elegir 1376ms
+     âœ“ busca FERRETERÃA por razÃ³n social y llena el documento al elegir 1083ms
+     âœ“ envÃ­a el RUC al mismo endpoint y muestra el cliente 988ms
+     âœ“ informa el error de red sin mostrar cero resultados como respuesta 890ms
+ âœ“ test/unit/modules/invoices/invoicePageAddSearch.test.tsx (7 tests) 6557ms
+   âœ“ ruta 01: solo la selecciÃ³n del catÃ¡logo crea una lÃ­nea 1897ms
+   âœ“ ruta 03: solo la selecciÃ³n del catÃ¡logo crea una lÃ­nea 1446ms
+   âœ“ pagina: Alt+L solo enfoca bÃºsqueda con lÃ­neas seleccionadas 1439ms
+   âœ“ pagina: elegir otra lÃ­nea cuando no hay fila vacÃ­a aÃ±ade sin reemplazar la anterior 1114ms
+ âœ“ test/unit/modules/invoices/invoiceVentanilla.test.tsx (12 tests) 7324ms
+   âœ“ agrupa operaciÃ³n a la izquierda y facturaciÃ³n, liquidaciÃ³n y emisiÃ³n en el otro panel 523ms
+   âœ“ el acceso Efectivo conserva el contrato de emisiÃ³n y no envÃ­a entrega ni vuelto 863ms
+   âœ“ el acceso Yape conserva el contrato de emisiÃ³n y no envÃ­a entrega ni vuelto 649ms
+   âœ“ el acceso Tarjeta conserva el contrato de emisiÃ³n y no envÃ­a entrega ni vuelto 774ms
+   âœ“ calcula el vuelto en vivo al cambiar la entrega o la cantidad de productos 697ms
+   âœ“ una entrega insuficiente muestra pendiente y mantiene habilitada la emisiÃ³n 541ms
+   âœ“ valida al salir del documento, oculta el error durante la ediciÃ³n y enlaza el resumen al campo 572ms
+   âœ“ revisiÃ³n permite cambiar una secciÃ³n sin enviar ni perder las lÃ­neas 640ms
+   âœ“ recupera el borrador real de la pantalla y conserva lo digitado tras un error de envÃ­o 1771ms
+ âœ“ test/unit/modules/invoices/invoiceIssuerRucPin.test.tsx (17 tests) 1165ms
+   âœ“ el QR del modal usa configuraciÃ³n disponible=true y respaldo de sesiÃ³n si falla 376ms
+ âœ“ test/unit/modules/invoices/invoiceDetractionDeadlineUi.test.tsx (4 tests) 1244ms
+   âœ“ distingue pendientes vencidos, movimientos tardÃ­os y registros histÃ³ricos de depÃ³sitos oportunos 332ms
+   âœ“ Registrar: la advertencia de fecha tardÃ­a no bloquea ni altera el guardado 464ms
+   âœ“ Editar: la advertencia de fecha tardÃ­a no bloquea ni altera el guardado 315ms
+stderr | test/unit/modules/invoices/bandeja-ui.test.tsx > fila verificada=true publica importes o inconsistencia
+In HTML, <p> cannot be a descendant of <p>.
+This will cause a hydration error.
+System.Management.Automation.RemoteException
+  <table>
+    <tbody>
+      <InvoiceTableRow comprobante={{id:"F001-52", ...}} onVerXml={function Mock} onVerCdr={function Mock} ...>
+        <TableRow className="cursor-poi..." tabIndex={0} data-invoice-id={undefined} aria-label="Ver detall..." ...>
+          <tr data-slot="table-row" className="border-b t..." tabIndex={0} data-invoice-id={undefined} ...>
+            <TableCell>
+            <TableCell>
+            <TableCell>
+            <TableCell align="right">
+              <td data-slot="table-cell" data-align="right" className={"p-2 alig..."}>
+                <PageText variant="label">
+>                 <p data-slot="page-text" data-variant="label" className="text-xs font-medium text-foreground">
+                    <PageText variant="caption">
+>                     <p data-slot="page-text" data-variant="caption" className="text-xs text-muted-foreground">
+            ...
+System.Management.Automation.RemoteException
+<p> cannot contain a nested <p>.
+See this log for the ancestor stack trace.
+System.Management.Automation.RemoteException
+ âœ“ test/unit/modules/invoices/partnerRecords.test.tsx (4 tests) 1094ms
+   âœ“ edita y elimina en Direcciones con refresco 535ms
+ âœ“ test/unit/modules/auth/createUser.test.tsx (6 tests) 1036ms
+   âœ“ ADMIN crea con el contrato del servidor, limpia la contraseÃ±a y refresca la lista 476ms
+ âœ“ test/unit/modules/invoices/retencionSinGravada.test.tsx (6 tests) 1168ms
+   âœ“ la pÃ¡gina real deja de mostrar retenciÃ³n sin gravada y la conserva en gravada pura 1155ms
+ âœ“ test/unit/modules/invoices/invoiceIssuerBnAccount.test.tsx (7 tests) 1202ms
+   âœ“ filtra letras al escribir y conserva ceros y maxLength 11 665ms
+ âœ“ test/unit/modules/invoices/invoiceIntegerInput.test.tsx (17 tests) 1109ms
+   âœ“ escribir 1.001 conserva solo la parte entera y nunca concatena la fracciÃ³n 435ms
+ âœ“ test/unit/modules/sire/sireHealthDashboard.test.tsx (10 tests) 1183ms
+ âœ“ test/unit/modules/invoices/cueva-single-identity.test.tsx (3 tests) 945ms
+   âœ“ boleta usa un solo input y reutiliza la consulta DNI de Decolecta 559ms
+   âœ“ el mismo campo consulta RUC y presenta la identidad sin agregar otro input 332ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoiceD1Config.test.tsx (11 tests) 1470ms
+   âœ“ PUT solo envÃ­a lo escrito y cambiado; limpia las contraseÃ±as despuÃ©s de guardar 425ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoiceIcbperVias.test.tsx (2 tests) 1415ms
+   âœ“ 10 bolsas ingresadas en una lÃ­nea calculan S/ 5 de ICBPER 900ms
+   âœ“ el botÃ³n carga bolsas sobre el producto sin crear una lÃ­nea sintÃ©tica 504ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/bandeja-ui.test.tsx (29 tests) 1788ms
+   âœ“ modal ERROR_RED origen TRANSPORTE_INCIERTO CDR=false consulta=true 371ms
+ âœ“ test/unit/modules/invoices/invoicePulidoClienteEmision.test.tsx (4 tests) 8311ms
+   âœ“ pagina: clic vincula documento/nombre al payload del PRIMER intento sin reescribirlos 2440ms
+   âœ“ pagina: teclado vincula documento/nombre al payload del PRIMER intento sin reescribirlos 1911ms
+   âœ“ pagina: texto-sin-confirmar vincula documento/nombre al payload del PRIMER intento sin reescribirlos 3155ms
+   âœ“ Parte 9 cambiar una factura al crÃ©dito a boleta borra el cronograma y bloquea crÃ©dito 801ms
+ âœ“ test/unit/modules/invoices/invoiceBajaEnvio.test.tsx (17 tests) 1303ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+stderr | test/unit/modules/invoices/clientesRoute.test.tsx > crea terceros con roles [ 'PROVEEDOR', 'IMPORTADOR', â€¦(2) ] sin forzar CLIENTE
+Sync a foreign_suppliers completado o manejado en backend: AxiosError: Network Error
+    at XMLHttpRequest.handleError (file:///C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/node_modules/axios/lib/adapters/xhr.js:170:21)
+    at XMLHttpRequest.invokeTheCallbackFunction (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\generated\EventHandlerNonNull.js:14:28)
+    at XMLHttpRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\create-event-accessor.js:35:32)
+    at innerInvokeEventListeners (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:350:25)
+    at invokeEventListeners (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:286:3)
+    at XMLHttpRequestImpl._dispatch (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\events\EventTarget-impl.js:233:9)
+    at fireAnEvent (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\events.js:18:36)
+    at requestErrorSteps (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:130:3)
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:59:3)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Axios.request (file:///C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/node_modules/axios/lib/core/Axios.js:48:43)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at Object.createForeignSupplier (C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/src/modules/customs/services/catalogsApi.ts:96:22)
+    at Object.mutationFn (C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/src/modules/customs/components/PartnerFormDialog.tsx:298:13) {
+  isAxiosError: true,
+  code: 'ERR_NETWORK',
+  config: [Object: null prototype] {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false,
+      legacyInterceptorReqResOrdering: true,
+      advertiseZstdAcceptEncoding: false,
+      validateStatusUndefinedResolves: true
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 15000,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json',
+      'Content-Type': 'application/json',
+      Authorization: 'Bearer ***'
+    },
+    baseURL: '/api/v1',
+    withCredentials: true,
+    method: 'post',
+    url: '/customs/suppliers',
+    data: '{"businessName":"Proveedor nuevo","taxId":"20555555556","countryCode":"CN","paymentTerms":"30_DIAS","isRelated":false,"defaultCurrency":"USD"}',
+    allowAbsoluteUrls: true
+  },
+  request: XMLHttpRequest {},
+  event: ProgressEvent { isTrusted: [Getter] }
+}
+System.Management.Automation.RemoteException
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/sire/sireReconciliationPage.test.tsx (3 tests) 1078ms
+   âœ“ SireReconciliationPage (3)
+     âœ“ solo muestra el RUC de sesiÃ³n y no solicita ni muestra contraseÃ±as SOL 385ms
+     âœ“ mantiene la conciliaciÃ³n pendiente hasta la respuesta del backend 429ms
+ âœ“ test/unit/lib/apiClient.test.ts (7 tests) 771ms
+   âœ“ en producciÃ³n usa Render directo con el prefijo /api/v1 704ms
+ âœ“ test/unit/modules/sire/sireConfiguracion.test.tsx (5 tests) 827ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/clientesRoute.test.tsx (19 tests) 10432ms
+   âœ“ ADMIN accede a Clientes con filtro y alta inicial CLIENTE, edita y no elimina 2711ms
+   âœ“ OPERADOR_FACTURACION accede a Clientes con filtro y alta inicial CLIENTE, edita y no elimina 614ms
+   âœ“ OPERATOR accede a Clientes con filtro y alta inicial CLIENTE, edita y no elimina 552ms
+   âœ“ CONTADOR tiene lectura, incluida la ficha de direcciones, contactos y bancos 761ms
+   âœ“ ACCOUNTANT tiene lectura, incluida la ficha de direcciones, contactos y bancos 783ms
+   âœ“ AUDITOR tiene lectura, incluida la ficha de direcciones, contactos y bancos 686ms
+   âœ“ redirige la URL antigua con reemplazo, sin montar el contexto aduanero ni crear bucles 364ms
+   âœ“ ofrece una Ãºnica casa del maestro en FacturaciÃ³n y ninguna entrada en Importaciones 343ms
+   âœ“ consulta todos los roles desde el contexto de FacturaciÃ³n 739ms
+   âœ“ crea terceros con roles [ 'PROVEEDOR' ] sin forzar CLIENTE 540ms
+   âœ“ crea terceros con roles [ 'PROVEEDOR', 'IMPORTADOR', â€¦(2) ] sin forzar CLIENTE 922ms
+   âœ“ edita y guarda un proveedor sin CLIENTE y conserva su ficha 548ms
+ âœ“ test/unit/modules/invoices/invoiceReceiverIdentityForm.test.tsx (16 tests) 10063ms
+   âœ“ la discrepancia auditada bloquea revisiÃ³n y emisiÃ³n con el nombre del maestro 747ms
+   âœ“ el nombre coincidente FERRETERÃA LOS ANDES S.A.C. permite revisar sin reescribir el payload 705ms
+   âœ“ el nombre coincidente   ferreteria   LOS andes s.a.c.   permite revisar sin reescribir el payload 654ms
+   âœ“ un receptor no registrado sigue pudiendo revisar 534ms
+   âœ“ boleta conserva la selecciÃ³n de 6/20100070970 desde el maestro 896ms
+   âœ“ boleta conserva la selecciÃ³n de 1/12345678 desde el maestro 920ms
+   âœ“ Notas 07 tambiÃ©n bloquea un receptor del origen que discrepa del maestro 857ms
+   âœ“ Notas 08 tambiÃ©n bloquea un receptor del origen que discrepa del maestro 562ms
+   âœ“ un fallo de lectura no se confunde con documento ausente y permite reintentar 633ms
+   âœ“ tambiÃ©n cruza terceros registrados inactivos o de otro rol 430ms
+   âœ“ la confirmaciÃ³n vuelve a bloquear si cambia el nombre registrado durante la revisiÃ³n 591ms
+   âœ“ espera la lectura del maestro y no interpreta una consulta pendiente como ausencia 483ms
+   âœ“ boleta bloquea el nombre ajeno para 20100070970 antes de revisar 590ms
+   âœ“ boleta bloquea el nombre ajeno para 12345678 antes de revisar 676ms
+   âœ“ Notas permite revisar cuando el receptor del origen coincide con el maestro 778ms
+ âœ“ test/unit/modules/invoices/p9-form-wiring.test.tsx (2 tests) 1168ms
+   âœ“ LiquidaciÃ³n muestra referencia gratuita y descuento global y el cambio DNI fuerza Contado 1095ms
+ âœ“ test/unit/modules/invoices/rucForms.test.tsx (19 tests) 10335ms
+   âœ“ pÃ¡gina real: rellena receptor, permite editar y transporta la direcciÃ³n editada sin modificar emisor 1324ms
+   âœ“ la consulta fallida es informativa y permite emitir con datos manuales 793ms
+   âœ“ no inventa direcciÃ³n cuando el proveedor la omite 809ms
+   âœ“ la selecciÃ³n del maestro cancela la consulta y conserva su direcciÃ³n y sus permisos 588ms
+   âœ“ seleccionar un maestro sin direcciÃ³n conserva el modo manual y editar documento limpia la direcciÃ³n 639ms
+   âœ“ FacturaciÃ³n: alta real de cliente consulta RUC y guarda las correcciones editables 583ms
+   âœ“ registro desde emisiÃ³n usa el mismo autorrelleno 540ms
+   âœ“ registro con direcciÃ³n ausente ofrece ediciÃ³n manual y error no bloqueante 402ms
+   âœ“ registro: una ediciÃ³n de tipo cancela respuestas pendientes 388ms
+   âœ“ registro: una ediciÃ³n de paÃ­s cancela respuestas pendientes 398ms
+   âœ“ registro: una ediciÃ³n de rol cancela respuestas pendientes 397ms
+   âœ“ registro: una ediciÃ³n de nombre cancela respuestas pendientes 402ms
+   âœ“ registro: una ediciÃ³n de direcciÃ³n cancela respuestas pendientes 387ms
+   âœ“ no consulta fuera de un alta RUC de cliente: sin-opciÃ³n 420ms
+   âœ“ no consulta fuera de un alta RUC de cliente: proveedor 413ms
+   âœ“ no consulta fuera de un alta RUC de cliente: extranjero 498ms
+   âœ“ no consulta fuera de un alta RUC de cliente: dni 428ms
+   âœ“ no consulta fuera de un alta RUC de cliente: invÃ¡lido 413ms
+   âœ“ el contexto compartido ajeno a FacturaciÃ³n conserva el alta sin consulta RUC 509ms
+ âœ“ test/unit/modules/invoices/invoiceServerPermissions.test.tsx (8 tests) 937ms
+   âœ“ pagina: fecha readonly con explicaciÃ³n, sin modificar el dÃ­a del borrador 401ms
+ âœ“ test/unit/modules/invoices/m1UxFilters.test.tsx (2 tests) 1621ms
+   âœ“ recupera de URL, muestra chips y elimina uno o todos sin ocultar filtros 566ms
+   âœ“ orden y paginaciÃ³n se aplican al conjunto y no muestran paginador para una pÃ¡gina 1053ms
+ âœ“ test/unit/modules/accounting/annualClose.test.tsx (3 tests) 858ms
+   âœ“ muestra el aÃ±o como encabezado y no como fila de la tabla 496ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/customs/partnerFormCustomsStandardization.test.tsx (5 tests) 892ms
+   âœ“ PartnerFormDialog: EstandarizaciÃ³n de Proveedor del Exterior vs Vista General (5)
+     âœ“ en modo customs (Importaciones), renderiza el formulario estandarizado de 4 secciones y oculta los checkboxes de roles 381ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/customs/newImportOrderSuppliers.test.tsx (1 test) 838ms
+   âœ“ resuelve proveedor y banco por API dentro del modal, sin navegar al maestro 835ms
+ âœ“ test/unit/modules/accounting/accountCombobox.test.tsx (5 tests) 669ms
+ âœ“ test/unit/modules/invoices/invoiceCierreDuplicados.test.tsx (5 tests) 859ms
+   âœ“ 6C selecciÃ³n duplicada exige decidir Fusionar cantidades 399ms
+ âœ“ test/unit/components/uiComponents.test.tsx (20 tests) 335ms
+ âœ“ test/unit/modules/invoices/invoiceItemsLayout.test.tsx (8 tests) 770ms
+ âœ“ test/unit/modules/invoices/invoiceConsultaSunat.test.tsx (7 tests) 592ms
+   âœ“ detalle consulta solo por acciÃ³n explÃ­cita y muestra estado, cÃ³digo y mensaje sin cerrar 440ms
+ âœ“ test/unit/modules/invoices/cueva-pos-payment.test.tsx (3 tests) 718ms
+   âœ“ POS consume el medio global y envÃ­a ese medio a emisiÃ³n y al reintento compatible de cobro 434ms
+ âœ“ test/unit/modules/accounting/accountingGuidePage.test.tsx (4 tests) 724ms
+   âœ“ AccountingGuidePage (4)
+     âœ“ explica los cinco procesos contables 311ms
+ âœ“ test/unit/modules/invoices/partnerStatus.test.tsx (3 tests) 629ms
+   âœ“ reactiva e inactiva y refresca la ficha y lista 415ms
+ âœ“ test/unit/modules/invoices/paqueteBancos.test.tsx (2 tests) 733ms
+   âœ“ guarda por el endpoint real, relee BCP/USD y conserva la cuenta al reabrir la ficha 572ms
+ âœ“ test/unit/modules/invoices/invoiceCierre6cCarga.test.tsx (6 tests) 745ms
+ âœ“ test/unit/modules/accounting/annualCloseWizard.test.tsx (3 tests) 624ms
+ âœ“ test/unit/modules/invoices/partnerSummary.test.tsx (3 tests) 380ms
+ âœ“ test/unit/modules/auth/authRateLimit.test.tsx (9 tests) 666ms
+   âœ“ login HTTP 429 muestra el mensaje correspondiente 332ms
+ âœ“ test/unit/hooks/useRolePermissions.test.tsx (7 tests) 434ms
+ âœ“ test/unit/modules/invoices/paqueteContactoAlta.test.tsx (1 test) 513ms
+   âœ“ el alta real transmite email y telÃ©fono junto a los campos generales sin descartarlos 511ms
+ âœ“ test/unit/modules/invoices/invoicePulidoPresentacion.test.tsx (8 tests) 613ms
+   âœ“ listado y detalle presentan bloqueo local con motivo 3128: PaymentMeansID Contado, sin cambiar RECHAZADO 356ms
+ âœ“ test/unit/modules/invoices/invoiceAggregateMembers.test.tsx (3 tests) 567ms
+   âœ“ RA muestra miembros y abre el detalle real por id 381ms
+ âœ“ test/unit/modules/auth/useActionPermissions.test.tsx (7 tests) 509ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoiceFechaImportes.test.tsx (1 test) 784ms
+   âœ“ cambiar solo la fecha conserva el valor unitario y la liquidaciÃ³n 781ms
+ âœ“ test/unit/modules/sire/sireMapeoContablePage.test.tsx (3 tests) 634ms
+ âœ“ test/unit/modules/accounting/entryDetailDialog.test.tsx (6 tests) 614ms
+ âœ“ test/unit/modules/sire/sireLifecycle.spec.tsx (4 tests) 387ms
+ âœ“ test/unit/modules/sire/sireCredentials.test.tsx (2 tests) 384ms
+ âœ“ test/unit/modules/invoices/invoicePulido6bOrigen.test.tsx (4 tests) 426ms
+ âœ“ test/unit/modules/invoices/p9-close.test.tsx (33 tests) 562ms
+ âœ“ test/unit/modules/invoices/invoiceDepositValidation.test.tsx (18 tests) 541ms
+   âœ“ monto del depÃ³sito (10)
+     âœ“ edita dinero, muestra el tope y bloquea guardar sin reemplazar vacÃ­o por el total 531ms
+ âœ“ test/unit/modules/invoices/EnviarResumenDiarioBoton.test.tsx (10 tests) 455ms
+ âœ“ test/unit/modules/invoices/invoiceCierreForzado.test.tsx (2 tests) 361ms
+ âœ“ test/unit/modules/sire/sireImport.spec.tsx (7 tests) 518ms
+   âœ“ SireImportPage (4)
+     âœ“ muestra el Ã©xito real de la importaciÃ³n encolada 316ms
+ âœ“ test/unit/modules/invoices/invoiceCierre6cFormato.test.tsx (3 tests) 362ms
+ âœ“ test/unit/modules/invoices/invoiceBandejaModal.test.tsx (29 tests) 16218ms
+   âœ“ fila ACEPTADO no rechazada conserva Estado CDR sin nuevos controles ni orientaciÃ³n 497ms
+   âœ“ clic en nÃºmero abre el mismo detalle modal con pestaÃ±as y capacidades 672ms
+   âœ“ clic en cliente abre el mismo detalle modal con pestaÃ±as y capacidades 514ms
+   âœ“ clic en importe abre el mismo detalle modal con pestaÃ±as y capacidades 518ms
+   âœ“ clic en estado abre el mismo detalle modal con pestaÃ±as y capacidades 424ms
+   âœ“ el modal se cierra con Cerrar y devuelve el foco a la fila 498ms
+   âœ“ el modal se cierra con Escape y devuelve el foco a la fila 408ms
+   âœ“ el modal se cierra con fondo y devuelve el foco a la fila 462ms
+   âœ“ las tres descargas se mantienen dentro del detalle usando el flujo existente 592ms
+   âœ“ el reintento trasladado al modal conserva la guarda de transporte: true 446ms
+   âœ“ el reintento trasladado al modal conserva la guarda de transporte: false 340ms
+   âœ“ Notas 07 abre modal sin acciones mediante clic, conservando capacidades y cierre 999ms
+   âœ“ Notas 07 abre modal sin acciones mediante Enter, conservando capacidades y cierre 1005ms
+   âœ“ Notas 07 abre modal sin acciones mediante Espacio, conservando capacidades y cierre 1098ms
+   âœ“ Notas 08 abre modal sin acciones mediante clic, conservando capacidades y cierre 908ms
+   âœ“ Notas 08 abre modal sin acciones mediante Enter, conservando capacidades y cierre 946ms
+   âœ“ Notas 08 abre modal sin acciones mediante Espacio, conservando capacidades y cierre 890ms
+   âœ“ Notas 07 conserva el reintento de la fila dentro del modal 813ms
+   âœ“ Notas 08 conserva el reintento de la fila dentro del modal 824ms
+   âœ“ rechazo 01: resumen sin botÃ³n conserva la apertura por fila y toda la orientaciÃ³n en el modal 422ms
+   âœ“ rechazo 03: resumen sin botÃ³n conserva la apertura por fila y toda la orientaciÃ³n en el modal 383ms
+   âœ“ rechazo 07: resumen sin botÃ³n conserva la apertura por fila y toda la orientaciÃ³n en el modal 691ms
+   âœ“ rechazo 08: resumen sin botÃ³n conserva la apertura por fila y toda la orientaciÃ³n en el modal 718ms
+ âœ“ test/unit/modules/invoices/invoiceHistorialDetalle.test.tsx (3 tests) 541ms
+   âœ“ consulta el detalle y muestra fecha y mensaje del historial XSL 317ms
+ âœ“ test/unit/modules/invoices/invoicePricesWarehouse.test.tsx (3 tests) 366ms
+ âœ“ test/unit/modules/invoices/invoice8dFree.test.tsx (8 tests) 455ms
+ âœ“ test/unit/modules/invoices/invoiceRetencionMaestro.test.tsx (2 tests) 413ms
+ âœ“ test/unit/modules/invoices/partnerLegacyIdentity.test.tsx (2 tests) 436ms
+   âœ“ permite guardar otros datos sin enviar el documento guardado al PUT 429ms
+ âœ“ test/unit/modules/invoices/invoiceDateForms.test.tsx (8 tests) 557ms
+ âœ“ test/unit/modules/sire/sireProposalPanel.test.tsx (3 tests) 374ms
+ âœ“ test/unit/modules/invoices/partnerFormValidation.test.tsx (18 tests) 499ms
+   âœ“ maestro: validaciÃ³n compartida (18)
+     âœ“ bloquea guardar y muestra error por tipo en el diÃ¡logo real 416ms
+ âœ“ test/unit/modules/invoices/invoiceCuotaFoco.test.tsx (2 tests) 383ms
+   âœ“ un clic y teclear reemplaza el importe anterior y actualiza la suma 308ms
+ âœ“ test/unit/modules/invoices/p9-report.test.tsx (1 test) 366ms
+   âœ“ utilidad nula se distingue del cero en cada agrupaciÃ³n y su exportaciÃ³n 364ms
+ âœ“ test/unit/modules/invoices/invoiceCierreDocente.test.tsx (3 tests) 495ms
+   âœ“ 6G alta conserva bloqueo previo y asocia errores/foco sin cambiar reglas ni enviar 377ms
+ âœ“ test/unit/modules/invoices/invoiceBajasRace.test.tsx (2 tests) 317ms
+ âœ“ test/unit/modules/invoices/invoiceCierre6cHora.test.tsx (1 test) 262ms
+ âœ“ test/unit/modules/invoices/invoicePulido6bRefresh.test.tsx (2 tests) 317ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/invoices/invoiceFacturaDocumento.test.tsx (1 test) 506ms
+   âœ“ avisa RUC invÃ¡lido o DNI en factura y acepta un RUC vÃ¡lido escrito manualmente 503ms
+ âœ“ test/unit/modules/invoices/invoiceReprocesoPuente.test.tsx (14 tests) 346ms
+ âœ“ test/unit/modules/company/credencialesEmpresa.test.tsx (2 tests) 348ms
+ âœ“ test/unit/modules/invoices/invoiceCierreSpot.test.tsx (3 tests) 337ms
+ âœ“ test/unit/modules/invoices/paquetePaymentTerms.test.tsx (13 tests) 378ms
+   âœ“ tabla y ficha real reutilizan etiquetas humanas 367ms
+ âœ“ test/unit/modules/invoices/invoiceFiltroFechasUi.test.tsx (1 test) 333ms
+   âœ“ selector de fechas (1)
+     âœ“ comunica la fecha elegida en el control nativo 329ms
+ âœ“ test/unit/modules/invoices/invoice8cBridgePending.test.tsx (2 tests) 462ms
+   âœ“ Monitor consulta solo puentes pendientes, muestra causa y usa reprocesar-puente 365ms
+ âœ“ test/unit/modules/accounting/accountDistributionEditor.test.tsx (5 tests) 238ms
+ âœ“ test/unit/modules/invoices/invoiceReconciliacionVista.test.tsx (1 test) 339ms
+   âœ“ reconcilia la tarjeta con las filas aceptadas visibles del mismo rango 336ms
+ âœ“ test/unit/modules/invoices/invoicePulidoDashboard.test.tsx (3 tests) 265ms
+ âœ“ test/unit/modules/invoices/invoice8cAggregateMonitor.test.tsx (4 tests) 359ms
+ âœ“ test/unit/modules/invoices/invoiceCierre6cTraduccion.test.tsx (1 test) 268ms
+ âœ“ test/unit/modules/sire/sireReconciliation.spec.tsx (20 tests) 250ms
+ âœ“ test/unit/modules/invoices/pulidosAntiguedad.test.tsx (3 tests) 221ms
+ âœ“ test/unit/modules/invoices/invoiceCierreSeries.test.tsx (2 tests) 254ms
+ âœ“ test/unit/modules/invoices/m1UxStates.test.tsx (17 tests) 299ms
+ âœ“ test/unit/modules/invoices/invoiceEmitBagsSelector.test.tsx (1 test) 285ms
+ âœ“ test/unit/modules/invoices/invoiceEmissionNotesPage.test.tsx (22 tests) 21665ms
+   âœ“ nota 07 sobre F001-00000001 conserva serie FC01 y el payload del traductor anterior 1240ms
+   âœ“ nota 07 sobre B001-00000002 conserva serie BC01 y el payload del traductor anterior 832ms
+   âœ“ nota 08 sobre F001-00000001 conserva serie FD01 y el payload del traductor anterior 812ms
+   âœ“ nota 08 sobre B001-00000002 conserva serie BD01 y el payload del traductor anterior 696ms
+   âœ“ sin documento origen no abre la revisiÃ³n ni emite 336ms
+   âœ“ bloquea saldo insuficiente antes de revisar 647ms
+   âœ“ revalida el saldo inmediatamente antes de emitir 800ms
+   âœ“ las cantidades totales del servidor se validan ademÃ¡s del dinero 553ms
+   âœ“ un cambio de cantidades en el servidor se comprueba al confirmar 725ms
+   âœ“ un refresco de saldo no sobrescribe las cantidades editadas 550ms
+   âœ“ 07/13 hereda crÃ©dito y cuotas del origen sin que el predeterminado comercial las borre 1399ms
+   âœ“ Otros conceptos exige su sustento y mantiene 08 BonificaciÃ³n fuera del catÃ¡logo 1436ms
+   âœ“ ND aplica un importe parcial con el helper existente y preserva identidad y cantidad 792ms
+   âœ“ precarga la cantidad pendiente y limita desde el primer detalle 515ms
+   âœ“ el borrador local de Nota en contexto incrustado=false conserva origen, motivo y cantidades editadas 2395ms
+   âœ“ el borrador local de Nota en contexto incrustado=true conserva origen, motivo y cantidades editadas 2749ms
+   âœ“ una respuesta tardÃ­a del origen no pisa una lÃ­nea aÃ±adida por el usuario 524ms
+   âœ“ Notas incrusta 07 sobre F001-00000001, conserva serie FC01 y emite el mismo payload tras revisiÃ³n 983ms
+   âœ“ Notas incrusta 07 sobre B001-00000002, conserva serie BC01 y emite el mismo payload tras revisiÃ³n 925ms
+   âœ“ Notas incrusta 08 sobre F001-00000001, conserva serie FD01 y emite el mismo payload tras revisiÃ³n 826ms
+   âœ“ Notas incrusta 08 sobre B001-00000002, conserva serie BD01 y emite el mismo payload tras revisiÃ³n 879ms
+   âœ“ los filtros de la lista no reinician la nota ni agregan otro formulario 1048ms
+ âœ“ test/unit/modules/invoices/invoicePulido6bNumero.test.tsx (2 tests) 303ms
+ âœ“ test/unit/modules/auth/loginForm.test.tsx (4 tests) 377ms
+ âœ“ test/unit/modules/invoices/paqueteFechaTipo.test.tsx (5 tests) 321ms
+   âœ“ el mÃ­nimo de fecha de la pÃ¡gina real cambia al elegir factura o boleta 311ms
+ âœ“ test/unit/modules/accounting/trialBalancePage.test.tsx (2 tests) 325ms
+ âœ“ test/unit/modules/invoices/invoiceLineFields.test.tsx (3 tests) 248ms
+ âœ“ test/unit/layout/keyboardShortcuts.test.tsx (2 tests) 239ms
+ âœ“ test/unit/modules/invoices/cueva-configuration.test.tsx (3 tests) 244ms
+ âœ“ test/unit/modules/invoices/invoiceDescuentoGlobal.test.tsx (5 tests) 193ms
+ âœ“ test/unit/modules/invoices/invoiceDetallesBandeja.test.tsx (2 tests) 316ms
+ âœ“ test/unit/modules/invoices/invoiceCierrePrecio.test.tsx (1 test) 227ms
+ âœ“ test/unit/modules/invoices/invoiceCierre6cTransporte.test.tsx (3 tests) 348ms
+ âœ“ test/unit/modules/invoices/InvoiceConfigChecklist.test.tsx (8 tests) 214ms
+ âœ“ test/unit/modules/invoices/invoiceEmitFixedUnit.test.tsx (1 test) 226ms
+ âœ“ test/unit/modules/inventory/kardexTabs.test.tsx (1 test) 154ms
+ âœ“ test/unit/modules/invoices/paqueteBusquedaVacia.test.tsx (1 test) 208ms
+ âœ“ test/unit/modules/invoices/invoiceRvieSection.test.tsx (3 tests) 240ms
+ âœ“ test/unit/modules/sire/sireHealthHistoryCharts.test.tsx (3 tests) 217ms
+ âœ“ test/unit/modules/invoices/cueva-connection.test.tsx (2 tests) 227ms
+ âœ“ test/unit/modules/invoices/invoice8eUnitValue.test.tsx (6 tests) 185ms
+ âœ“ test/unit/modules/invoices/invoiceAvisosImportes.test.tsx (2 tests) 196ms
+ âœ“ test/unit/modules/invoices/paqueteSpotRetencion.test.tsx (5 tests) 203ms
+ âœ“ test/unit/modules/inventory/inventory8eDocumentReference.test.tsx (7 tests) 284ms
+ âœ“ test/unit/modules/invoices/invoiceEmitBagsInput.test.tsx (1 test) 199ms
+Error: AggregateError
+    at Object.dispatchError (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\xhr-utils.js:62:19)
+    at Request.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\xhr\XMLHttpRequest-impl.js:655:18)
+    at Request.emit (node:events:521:24)
+    at ClientRequest.<anonymous> (C:\Users\Oliver\Documents\Taller\Fronted-sistema-mype-sunat\node_modules\jsdom\lib\jsdom\living\helpers\http-request.js:127:14)
+    at ClientRequest.emit (node:events:509:28)
+    at emitErrorEvent (node:_http_client:109:11)
+    at Socket.socketErrorListener (node:_http_client:593:5)
+    at Socket.emit (node:events:509:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3) undefined
+ âœ“ test/unit/modules/auth/authContext.test.tsx (4 tests) 206ms
+ âœ“ test/unit/modules/auth/protectedRoutes.test.tsx (3 tests) 151ms
+ âœ“ test/unit/modules/invoices/invoiceCazaQr.test.ts (5 tests) 110ms
+ âœ“ test/unit/modules/invoices/invoiceEdicionCuotas.test.tsx (1 test) 166ms
+ âœ“ test/unit/modules/auth/passwordStrengthMeter.test.tsx (4 tests) 143ms
+ âœ“ test/unit/modules/auth/registerForm.test.tsx (4 tests) 205ms
+ âœ“ test/unit/modules/invoices/invoiceCombinedSummary.test.tsx (3 tests) 107ms
+ âœ“ test/unit/modules/auth/roleProtectedAdminAlias.test.tsx (2 tests) 122ms
+ âœ“ test/unit/modules/invoices/invoiceBandejaResiduos.test.tsx (3 tests) 125ms
+ âœ“ test/unit/modules/invoices/InvoiceStatusBadge.test.tsx (6 tests) 122ms
+ âœ“ test/unit/modules/invoices/invoiceAddFocus.test.tsx (1 test) 169ms
+ âœ“ test/unit/modules/invoices/rucAutofill.test.tsx (13 tests) 138ms
+ âœ“ test/unit/modules/invoices/invoiceCalculations.test.ts (33 tests) 43ms
+ âœ“ test/unit/modules/invoices/m1UxDraft.test.tsx (5 tests) 81ms
+ âœ“ test/unit/modules/invoices/invoiceExports.test.ts (12 tests) 131ms
+ âœ“ test/unit/modules/invoices/invoiceDetailRefresh.test.tsx (3 tests) 80ms
+ âœ“ test/unit/modules/invoices/invoicePulido6bImportes.test.tsx (1 test) 152ms
+ âœ“ test/unit/modules/invoices/invoiceOfflineIdempotency.test.ts (6 tests) 39ms
+ âœ“ test/unit/modules/customs/kardexLedgerCalculations.test.ts (3 tests) 38ms
+ âœ“ test/unit/modules/invoices/invoiceNotaOrigen.test.ts (25 tests) 34ms
+ âœ“ test/unit/modules/invoices/invoiceItemsCreditSpot.test.ts (35 tests) 26ms
+ âœ“ test/unit/modules/invoices/invoice8fSeriesLimit.test.tsx (3 tests) 165ms
+ âœ“ test/unit/modules/invoices/invoiceNoteQuantities.test.tsx (9 tests) 27ms
+ âœ“ test/unit/modules/invoices/invoiceSettingsAndSearch.test.ts (40 tests) 25ms
+ âœ“ test/unit/modules/auth/roleNormalization.test.ts (9 tests) 50ms
+ âœ“ test/unit/modules/invoices/invoiceM1Regressions.test.ts (26 tests) 37ms
+ âœ“ test/unit/modules/invoices/invoiceTa63Resumen.test.tsx (1 test) 102ms
+ âœ“ test/unit/modules/invoices/InvoiceStorageNote.test.tsx (5 tests) 103ms
+ âœ“ test/unit/modules/invoices/invoiceMapper.test.ts (44 tests) 24ms
+ âœ“ test/unit/modules/invoices/invoiceNotaSaldo.test.tsx (1 test) 128ms
+ âœ“ test/unit/modules/invoices/invoicePulido6bPago.test.tsx (5 tests) 39ms
+ âœ“ test/unit/modules/invoices/invoiceCierreNotas.test.tsx (2 tests) 98ms
+ âœ“ test/unit/modules/invoices/invoiceNotasPrecargaCapada.test.tsx (4 tests) 29ms
+ âœ“ test/unit/modules/invoices/invoiceEmitPayload.test.ts (27 tests) 54ms
+ âœ“ test/unit/modules/customs/duaWizardSchema.test.ts (9 tests) 19ms
+ âœ“ test/unit/modules/invoices/invoiceAvisoContable.test.ts (1 test) 18ms
+ âœ“ test/unit/modules/invoices/invoiceRetencionUnificada.test.tsx (6 tests) 18ms
+ âœ“ test/unit/modules/invoices/invoiceItemsFromProduct.test.ts (14 tests) 16ms
+ âœ“ test/unit/modules/invoices/invoiceEmitQuantity.test.tsx (18 tests) 28ms
+ âœ“ test/unit/lib/outbox.test.ts (11 tests) 18ms
+ âœ“ test/unit/modules/customs/customsValidation.test.ts (6 tests) 16ms
+ âœ“ test/unit/modules/sire/sireDashboardApi.test.ts (4 tests) 24ms
+ âœ“ test/unit/modules/invoices/invoiceIdempotency.test.ts (9 tests) 13ms
+ âœ“ test/unit/modules/sire/sireConfiguracionApi.test.ts (3 tests) 13ms
+ âœ“ test/unit/modules/invoices/bandeja-amounts.test.ts (26 tests) 17ms
+ âœ“ test/unit/modules/invoices/invoiceFechaEmisionD9.test.ts (16 tests) 13ms
+ âœ“ test/unit/modules/invoices/bandeja-state.test.ts (24 tests) 16ms
+ âœ“ test/unit/modules/invoices/invoiceHistoricasContrato.test.ts (7 tests) 12ms
+ âœ“ test/unit/modules/customs/shipmentSchema.test.ts (6 tests) 20ms
+ âœ“ test/unit/modules/invoices/m1RedondeoParidad.test.ts (18 tests) 11ms
+ âœ“ test/unit/modules/customs/goodsReceiptSchema.test.ts (7 tests) 18ms
+ âœ“ test/unit/modules/inventory/productSchema.test.ts (6 tests) 20ms
+ âœ“ test/unit/modules/invoices/inventoryProductsApi.test.ts (12 tests) 15ms
+ âœ“ test/unit/modules/invoices/invoiceDescuentoLinea.test.ts (3 tests) 13ms
+ âœ“ test/unit/modules/invoices/invoiceNormativeRules.test.ts (11 tests) 11ms
+ âœ“ test/unit/modules/invoices/cueva-debit-amount.test.ts (2 tests) 12ms
+ âœ“ test/unit/modules/invoices/invoiceBandejaRegresion.test.ts (3 tests) 13ms
+ âœ“ test/unit/modules/invoices/invoiceDetraccionLinea.test.ts (14 tests) 12ms
+ âœ“ test/unit/modules/invoices/invoiceMetricsPeriodo.test.ts (23 tests) 11ms
+ âœ“ test/unit/modules/invoices/invoiceTributosXml.test.ts (1 test) 16ms
+ âœ“ test/unit/modules/accounting/origenLabels.test.ts (17 tests) 12ms
+ âœ“ test/unit/modules/customs/localExpenseSchema.test.ts (9 tests) 26ms
+ âœ“ test/unit/modules/invoices/invoiceStockLinea.test.ts (17 tests) 8ms
+ âœ“ test/unit/modules/sire/sireProposalApi.test.ts (2 tests) 16ms
+ âœ“ test/unit/modules/invoices/invoiceStockEIcbper.test.ts (12 tests) 9ms
+ âœ“ test/unit/modules/invoices/invoiceDetractionDeadline.test.ts (12 tests) 10ms
+ âœ“ test/unit/modules/invoices/invoiceApiMapper.test.ts (11 tests) 11ms
+ âœ“ test/unit/modules/purchases/rucProveedor.test.ts (14 tests) 9ms
+ âœ“ test/unit/modules/invoices/invoiceNotaOrigenRegresiones.test.ts (7 tests) 9ms
+ âœ“ test/unit/lib/apiErrors.test.ts (12 tests) 8ms
+ âœ“ test/unit/modules/invoices/invoiceSpotCentimos.test.tsx (3 tests) 27ms
+ âœ“ test/unit/modules/invoices/invoiceSections.test.ts (9 tests) 10ms
+ âœ“ test/unit/modules/sire/empresaApiConfig.test.ts (4 tests) 11ms
+ âœ“ test/unit/modules/invoices/invoiceAlertas.test.ts (8 tests) 6ms
+ âœ“ test/unit/modules/invoices/invoiceAdvancedRules.test.ts (5 tests) 10ms
+ âœ“ test/unit/modules/invoices/invoiceConfigurationValidation.test.ts (22 tests) 10ms
+ âœ“ test/unit/modules/invoices/invoiceQueueEvents.test.ts (2 tests) 6ms
+ âœ“ test/unit/modules/invoices/invoicePulido6bRed.test.ts (1 test) 7ms
+ âœ“ test/unit/modules/invoices/invoiceReceiverIdentity.test.ts (10 tests) 6ms
+ âœ“ test/unit/modules/customs/paySettlementSchema.test.ts (5 tests) 10ms
+ âœ“ test/unit/modules/invoices/invoiceFiltroFechas.test.ts (2 tests) 6ms
+ âœ“ test/unit/modules/invoices/invoiceTa63CatalogoFechas.test.ts (3 tests) 6ms
+ âœ“ test/unit/modules/auth/actionPermissionsApi.test.ts (2 tests) 6ms
+ âœ“ test/unit/modules/customs/customsCalculations.test.ts (4 tests) 5ms
+ âœ“ test/unit/modules/inventory/manualMovementSchema.test.ts (4 tests) 9ms
+ âœ“ test/unit/modules/auth/rolesApi.test.ts (3 tests) 5ms
+ âœ“ test/unit/modules/inventory/pleExportSchema.test.ts (4 tests) 7ms
+ âœ“ test/unit/modules/sire/sireHealthSignal.test.ts (7 tests) 4ms
+ âœ“ test/unit/modules/invoices/invoiceRedError.test.ts (6 tests) 4ms
+ âœ“ test/unit/modules/invoices/invoiceEmptyRow.test.tsx (4 tests) 6ms
+ âœ“ test/unit/modules/customs/landedCostProration.test.ts (4 tests) 4ms
+ âœ“ test/unit/lib/formattersDate.test.ts (4 tests) 4ms
+ âœ“ test/unit/modules/invoices/invoiceIgvReferencial.test.tsx (8 tests) 5ms
+ âœ“ test/unit/modules/invoices/invoiceTramaQrDigest.test.ts (9 tests) 5ms
+ âœ“ test/unit/modules/invoices/invoiceNotasErrorVisible.test.tsx (3 tests) 4ms
+ âœ“ test/unit/modules/invoices/invoiceResumenes.test.ts (8 tests) 4ms
+ âœ“ test/unit/modules/invoices/summaryTicketTimeout.test.ts (1 test) 4ms
+ âœ“ test/unit/modules/invoices/cueva-commercial-defaults.test.ts (3 tests) 3ms
+ âœ“ test/unit/modules/auth/loginRedirect.test.ts (3 tests) 2ms
+
+ Test Files  236 passed (236)
+      Tests  1751 passed (1751)
+   Start at  10:23:10
+   Duration  38.65s (environment 45%, import 32%, tests 20%, setup 1%, transform 1%)
+
+Environment  jsdom was created 236 times Â· 489.70s total, 45% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+EXIT=0
+

@@ -1,4 +1,5 @@
 import type { ImportesBandeja } from '../lib/invoiceBandejaAmounts';
+import type { MedioPagoVenta } from './invoiceEmision.types';
 import type { ResultadoPresentacion } from '../lib/invoiceResultPresentation';
 /**
  * Estado de un comprobante frente a SUNAT, tal como lo pinta el front.
@@ -126,6 +127,7 @@ export interface Invoice {
    * "Contado".
    */
   formaPago?: 'Contado' | 'Credito' | null;
+  medioPago?: MedioPagoVenta | null;
   /** Cronograma que viajó en el `cac:PaymentTerms` del XML. */
   cuotas?: readonly {
     numero: string;
@@ -200,20 +202,12 @@ export interface InvoiceListado {
   hash_cpe?: string | null;
   cdr_descripcion?: string | null;
   forma_pago?: 'Contado' | 'Credito' | null;
+  medio_pago?: MedioPagoVenta | null;
   cuotas?: readonly {
     numero: string;
     monto: number;
     vencimiento: string;
   }[];
-}
-
-/** Página de comprobantes que devuelve `GET /invoices`. */
-export interface PaginaComprobantes {
-  data: InvoiceListado[];
-  total: number;
-  page: number;
-  page_size: number;
-  total_pages: number;
 }
 
 /** Payload de alta del comprobante (POST /invoices). */

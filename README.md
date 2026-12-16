@@ -236,3 +236,13 @@ Para mantener el código ordenado y evitar conflictos entre los 5 integrantes de
 ## 📄 9. Licencia
 
 Proyecto académico y profesional para Taller Integrador de Sistemas. Todos los derechos reservados © 2026.
+
+## Documentación de entrega
+
+- [Manual de usuario](docs/manual-usuario/README.md).
+- [Guía de videos E2E](docs/pruebas/videos/README.md).
+- [Evidencias y documentación de pruebas](test/evidencias/README.md).
+- [Guía técnica de la suite](test/README.md).
+
+La documentación de los seis tipos de prueba se mantiene en el
+[repositorio backend](https://github.com/Jhordy-Salirrosas/Sistema-gestion-mype-sunat/tree/fix/escalabilidad-hallazgos/test/evidencias/documentacion).

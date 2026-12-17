@@ -68,6 +68,20 @@ export const inventoryPurchasesApi = {
 
   supplierStatement: async (doc: string, options?: { limit?: number; offset?: number }): Promise<{ supplierDoc: string; purchases: Array<{ id: string; number: string; document: string; date: string; total: number; paid: number; balance: number; status: string }>; payments: Array<{ id: string; date: string; amount: number; method: string; reference: string; concept: string }>; totals: { total: number; paid: number; credited: number; balance: number }; pagination: { limit: number; offset: number; total: number; hasMore: boolean } }> => {
     const { data } = await apiClient.get(`/purchases/suppliers/${encodeURIComponent(doc)}/statement`, { params: options });
+    // Defensa: si el backend responde sin `pagination` (versión anterior), la UI
+    // no debe romper al abrir el modal. Se completa con lo que realmente vino.
+    if (!data?.pagination) {
+      const offset = options?.offset ?? 0;
+      return {
+        ...data,
+        pagination: {
+          limit: options?.limit ?? 100,
+          offset,
+          total: offset + (data?.purchases?.length ?? 0),
+          hasMore: false,
+        },
+      };
+    }
     return data;
   },
 

@@ -1,0 +1,299 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\Oliver\\Documents\\Taller\\.cache\\node-v24.24.0-win-x64\\node.exe",
+      "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "-c",
+      "playwright.blackbox.compras-ventas.config.ts"
+    ],
+    "configFile": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\playwright.blackbox.compras-ventas.config.ts",
+    "rootDir": "C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/test/blackbox/compras-ventas",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/test/evidencias/blackbox/compras-ventas/ejecuciones",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/test/blackbox/compras-ventas",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\blackbox\\compras-ventas\\ejecuciones",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\blackbox\\compras-ventas",
+        "snapshotDir": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\blackbox\\compras-ventas",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "video": "off",
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "launchOptions": {
+            "slowMo": 150
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test/evidencias/blackbox/compras-ventas/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "CN-CV.spec.ts",
+      "file": "CN-CV.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Caja Negra Compras–Ventas — Validaciones UI",
+          "file": "CN-CV.spec.ts",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "CN-CV-01 · RUC de proveedor inválido se rechaza y explica la causa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6241,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-17T04:38:44.083Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\blackbox\\compras-ventas\\ejecuciones\\CN-CV-Caja-Negra-Compras–V-2ac4e--rechaza-y-explica-la-causa-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dd9fddee96a297974113-eba81e9a1e09151c3c1e",
+              "file": "CN-CV.spec.ts",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "CN-CV-02 · razón social en blanco se rechaza sin registrar",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6592,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-17T04:38:50.388Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\blackbox\\compras-ventas\\ejecuciones\\CN-CV-Caja-Negra-Compras–V-ff2df-co-se-rechaza-sin-registrar-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dd9fddee96a297974113-8d472c064310be94c6da",
+              "file": "CN-CV.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "CN-CV-03 · dos filas con el mismo SKU se rechazan",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7142,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-17T04:38:56.986Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\blackbox\\compras-ventas\\ejecuciones\\CN-CV-Caja-Negra-Compras–V-c9528-on-el-mismo-SKU-se-rechazan-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dd9fddee96a297974113-780a05a37de0cdc5e505",
+              "file": "CN-CV.spec.ts",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "CN-CV-04 · punto de venta exige cliente antes de cobrar",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5354,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-17T04:39:04.135Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\blackbox\\compras-ventas\\ejecuciones\\CN-CV-Caja-Negra-Compras–V-961c3-ige-cliente-antes-de-cobrar-chromium\\test-finished-1.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dd9fddee96a297974113-8cc29897d690e5f41e81",
+              "file": "CN-CV.spec.ts",
+              "line": 59,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-17T04:38:43.772Z",
+    "duration": 25813.559,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

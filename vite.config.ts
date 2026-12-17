@@ -11,9 +11,10 @@ import { configDefaults, defineConfig } from "vitest/config"
  * `vite preview` cargaría la interfaz pero TODAS las llamadas a `/api` darían
  * 404, y la app se vería vacía aunque el backend estuviera arriba.
  */
+const proxyTarget = process.env.VITE_PROXY_TARGET || 'http://localhost:3000'
 const proxyApi = {
   '/api': {
-    target: 'http://localhost:3000',
+    target: proxyTarget,
     changeOrigin: true,
     secure: false,
   },
@@ -28,6 +29,11 @@ export default defineConfig({
   server: {
     allowedHosts,
     proxy: proxyApi,
+    // Playwright escribe capturas/trazas dentro de test/evidencias mientras corre.
+    // Sin esta exclusión, el watcher de Vite recarga la página en mitad de la prueba.
+    watch: {
+      ignored: ["**/test/evidencias/**", "**/test/evidencia/**", "**/docs/pruebas/**"],
+    },
   },
   preview: {
     allowedHosts,

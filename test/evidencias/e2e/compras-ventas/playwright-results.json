@@ -1,0 +1,229 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Users\\Oliver\\Documents\\Taller\\.cache\\node-v24.24.0-win-x64\\node.exe",
+      "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "-c",
+      "playwright.compras-ventas.config.ts"
+    ],
+    "configFile": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\playwright.compras-ventas.config.ts",
+    "rootDir": "C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/test/evidencias/e2e/compras-ventas/ejecuciones",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Oliver/Documents/Taller/Fronted-sistema-mype-sunat/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/compras-ventas\\.spec\\.ts/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\e2e\\compras-ventas\\ejecuciones",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\e2e",
+        "snapshotDir": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 180000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "launchOptions": {
+            "slowMo": 300
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test/evidencias/e2e/compras-ventas/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "compras-ventas.spec.ts",
+      "file": "compras-ventas.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Compras–Ventas — recorridos E2E",
+          "file": "compras-ventas.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-CV-01 · compra nacional → cuenta por pagar",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11715,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-17T04:38:20.525Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\e2e\\compras-ventas\\ejecuciones\\compras-ventas-Compras–Ven-7edcd-nacional-→-cuenta-por-pagar-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\e2e\\compras-ventas\\ejecuciones\\compras-ventas-Compras–Ven-7edcd-nacional-→-cuenta-por-pagar-chromium\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1ecdb068f06367391efb-ce4b4c3ee9e03ec6e6e6",
+              "file": "compras-ventas.spec.ts",
+              "line": 50,
+              "column": 3
+            },
+            {
+              "title": "E2E-CV-02 · cotización de venta → convertible al punto de venta",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10921,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-17T04:38:32.413Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\e2e\\compras-ventas\\ejecuciones\\compras-ventas-Compras–Ven-3bfd4-nvertible-al-punto-de-venta-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Oliver\\Documents\\Taller\\Fronted-sistema-mype-sunat\\test\\evidencias\\e2e\\compras-ventas\\ejecuciones\\compras-ventas-Compras–Ven-3bfd4-nvertible-al-punto-de-venta-chromium\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1ecdb068f06367391efb-519e74cbbeb4d7b2d49b",
+              "file": "compras-ventas.spec.ts",
+              "line": 96,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-17T04:38:20.206Z",
+    "duration": 23209.251,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

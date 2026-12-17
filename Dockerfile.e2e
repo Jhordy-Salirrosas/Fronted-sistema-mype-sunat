@@ -1,0 +1,12 @@
+# Imagen de laboratorio E2E: servidor Vite con proxy same-origin a la API.
+FROM node:24.24.0-bookworm-slim
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --ignore-scripts --no-audit --no-fund
+COPY index.html vite.config.ts tsconfig.json tsconfig.app.json tsconfig.node.json components.json ./
+COPY src ./src
+COPY public ./public
+RUN chown -R node:node /app
+USER node
+EXPOSE 5173
+CMD ["node", "node_modules/vite/bin/vite.js", "--host", "0.0.0.0", "--port", "5173"]

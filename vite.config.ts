@@ -28,6 +28,11 @@ export default defineConfig({
   server: {
     allowedHosts,
     proxy: proxyApi,
+    // Playwright escribe capturas/trazas dentro de test/evidencias mientras corre.
+    // Sin esta exclusión, el watcher de Vite recarga la página en mitad de la prueba.
+    watch: {
+      ignored: ["**/test/evidencias/**", "**/test/evidencia/**", "**/docs/pruebas/**"],
+    },
   },
   preview: {
     allowedHosts,

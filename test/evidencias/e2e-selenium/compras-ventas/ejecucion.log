@@ -1,0 +1,14 @@
+[2026-12-17T04:29:27.220Z] Selenium WebDriver contra http://127.0.0.1:5173
+[2026-12-17T04:29:27.515Z] navegador Edge iniciado en modo headless
+[2026-12-17T04:29:29.890Z] login Admin correcto
+[2026-12-17T04:29:29.890Z] E2E-CV-01 (Selenium) inicio
+[2026-12-17T04:29:31.575Z] captura: E2E-CV-01-compra-formulario.png
+[2026-12-17T04:29:32.020Z] captura: E2E-CV-01-compra-registrada.png
+[2026-12-17T04:29:32.934Z] captura: E2E-CV-01-cuenta-por-pagar.png
+[2026-12-17T04:29:32.934Z] E2E-CV-01 (Selenium) PASE
+[2026-12-17T04:29:32.934Z] E2E-CV-02 (Selenium) inicio
+[2026-12-17T04:29:34.384Z] captura: E2E-CV-02-cotizacion-formulario.png
+[2026-12-17T04:29:34.751Z] captura: E2E-CV-02-cotizacion-guardada.png
+[2026-12-17T04:29:35.738Z] captura: E2E-CV-02-pos-precargado.png
+[2026-12-17T04:29:35.739Z] E2E-CV-02 (Selenium) PASE
+[2026-12-17T04:29:35.739Z] RESULTADO GLOBAL: PASE — 2/2 flujos

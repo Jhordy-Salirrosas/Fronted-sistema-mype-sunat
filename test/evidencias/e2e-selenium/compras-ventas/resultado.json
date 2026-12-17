@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "herramienta": "Selenium WebDriver",
+  "navegador": "Microsoft Edge (headless)",
+  "base": "http://127.0.0.1:5173",
+  "inicio": "2026-12-17T04:29:27.220Z",
+  "duracionMs": 8519,
+  "casos": [
+    {
+      "id": "E2E-CV-01",
+      "nombre": "Compra nacional → cuenta por pagar",
+      "resultado": "PASE",
+      "archivo": "F001-771263"
+    },
+    {
+      "id": "E2E-CV-02",
+      "nombre": "Cotización de venta → POS precargado",
+      "resultado": "PASE",
+      "cliente": "CLIENTE SELENIUM 81773870"
+    }
+  ]
+}

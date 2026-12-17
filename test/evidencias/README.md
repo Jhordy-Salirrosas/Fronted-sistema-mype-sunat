@@ -22,6 +22,13 @@ se mantienen en el repositorio backend:
 
 Los videos de los recorridos E2E están en [`docs/pruebas/videos/README.md`](../../docs/pruebas/videos/README.md).
 
+## Cierre Compras–Ventas (Playwright y Selenium)
+
+- [Índice y cómo actualizar Notion](../../../Sistema-gestion-mype-sunat/test/evidencias/documentacion/compras-ventas/README.md)
+- E2E Playwright: [`e2e/compras-ventas.spec.ts`](../../e2e/compras-ventas.spec.ts) · evidencia en [`test/evidencias/e2e/compras-ventas/`](e2e/compras-ventas/)
+- Caja negra Playwright: [`test/blackbox/compras-ventas/CN-CV.spec.ts`](../blackbox/compras-ventas/CN-CV.spec.ts) · evidencia en [`test/evidencias/blackbox/compras-ventas/`](blackbox/compras-ventas/)
+- Selenium: [`e2e-selenium/compras-ventas.mjs`](../../e2e-selenium/compras-ventas.mjs) · evidencia en [`test/evidencias/e2e-selenium/compras-ventas/`](e2e-selenium/compras-ventas/)
+
 ## Última verificación local
 
 Con Node 24.24.0, tras fusionar `main` en la rama `fix/escalabilidad-hallazgos`:

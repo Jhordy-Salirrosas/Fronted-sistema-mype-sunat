@@ -23,6 +23,7 @@ const RUTAS_ADELANTADAS: ReadonlyArray<{ path: string; moduleCode: string }> = [
   { path: '/sire/mapeo-contable', moduleCode: 'M3' },
   // Panel de resiliencia: pantalla de administración que el catálogo del
   // servidor todavía no publica. Se permite a quien pueda ver facturación.
+  { path: '/purchases/payment-schedule', moduleCode: 'M8' },
   { path: '/resiliencia', moduleCode: 'M1' },
 ];
 
